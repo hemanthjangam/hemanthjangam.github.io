@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- tab icon: the portfolio's Bat-Signal (gold lamp disc, the site's bat cut out of it) on a night tile; built to read at 16px -->
+  <defs>
+    <radialGradient id="lamp" cx=".42" cy=".38" r=".62">
+      <stop offset="0" stop-color="#fff3c4"/>
+      <stop offset=".55" stop-color="#ffd35c"/>
+      <stop offset="1" stop-color="#ffc83d"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#0a0c11"/>
+  <circle cx="32" cy="32" r="25" fill="url(#lamp)"/>
+  <!-- same silhouette as the footer's bat-signal (viewBox 0 0 100 50), scaled to fit the disc -->
+  <path transform="translate(5.5 19) scale(.53)" fill="#0a0c11"
+        d="M50 15 L46.5 6 L45 13.5 C38 8.5 26 6.5 11 10.5 C19 14 21.5 20 19.5 28.5 C27.5 24 35.5 26 40 34.5 C44 30 47 32.5 50 41 C53 32.5 56 30 60 34.5 C64.5 26 72.5 24 80.5 28.5 C78.5 20 81 14 89 10.5 C74 6.5 62 8.5 55 13.5 L53.5 6 Z"/>
+</svg>

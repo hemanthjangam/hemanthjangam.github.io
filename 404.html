@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signal lost · Hemanth Jangam</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0c11">
+  <!-- GitHub Pages serves this file for any missing path, so every URL here is absolute -->
+  <link rel="icon" type="image/svg+xml" href="/favicon-cowl.svg?v=signal">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: dark; --ink: #ecebe6; --muted: #7c8392; --paper: #0a0c11; --signal: #ffc83d; --on-signal: #0a0c11; --edge: #363d4d; --surface: #1a1f2a; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body { margin: 0; background: radial-gradient(70% 50% at 50% 100%, rgba(255, 200, 61, .07), transparent 70%), linear-gradient(to bottom, #0a0c11 40%, #111522); color: var(--ink);
+      font-family: "Bricolage Grotesque", system-ui, sans-serif; display: grid; place-items: center; text-align: center; overflow: hidden; padding: 24px; }
+    main { position: relative; z-index: 1; }
+    /* a Bat-Signal that keeps sputtering: the lamp can't find the page */
+    .sig { width: 168px; height: 168px; margin: 0 auto 30px; border-radius: 50%; display: grid; place-items: center;
+      background: radial-gradient(circle, #fffbea 0%, #fbefc4 58%, #f1dc93 70%, rgba(241, 220, 147, 0) 72%);
+      box-shadow: 0 0 70px 22px rgba(255, 232, 160, .2); animation: sputter 4s linear infinite; }
+    .sig svg { width: 62%; height: auto; margin-top: 4%; fill: #090b1d; }
+    @keyframes sputter { 0%, 18%, 24%, 60%, 100% { opacity: 1; } 20% { opacity: .25; } 22% { opacity: .8; } 62% { opacity: .4; } 64% { opacity: 1; } 66% { opacity: .15; } 70% { opacity: 1; } }
+    .code { font-family: "JetBrains Mono", monospace; font-size: 13px; color: var(--signal); letter-spacing: .04em; }
+    h1 { font-size: clamp(40px, 7vw, 72px); font-weight: 800; letter-spacing: -.045em; line-height: 1; margin: 10px 0 14px; }
+    h1 span { color: var(--muted); }
+    p { font-family: "JetBrains Mono", monospace; font-size: 14px; color: var(--muted); margin: 0 auto 28px; max-width: 420px; line-height: 1.6; }
+    .pill { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 700; font-size: 15px; padding: 9px 18px; border-radius: 999px;
+      background: var(--signal); color: var(--on-signal); border: 2px solid #000; box-shadow: 0 3px 0 #000; transition: transform .35s cubic-bezier(.34, 1.56, .64, 1); }
+    .pill:hover { transform: translateY(-2px) rotate(-1.5deg); }
+    .pill:focus-visible { outline: 2px solid var(--signal); outline-offset: 4px; }
+    .pill.ghost { background: var(--surface); color: var(--ink); border-color: var(--edge); margin-left: 8px; }
+    /* the same skyline as the homepage */
+    .city { position: fixed; left: 0; right: 0; bottom: 0; height: clamp(70px, 14vh, 140px); pointer-events: none;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 140' preserveAspectRatio='none'%3E%3Cpath fill='%2306070a' d='M0 140V96h40V70h22v26h28V58h28V40h6v18h26v42h30V76h34v28h26V50h12V30h6v20h12v42h40V66h36v44h26V84h28V44h30v52h32V72h28v34h30V60h20V36h8V22h4v14h8v24h20v38h32V78h38v30h26V54h32v40h34V68h28v34h30V48h12V28h6v20h12v42h36V74h34v36h30V62h32v34h28V80h34V40h26v60h36V70h34v34h30V84h50v56z'/%3E%3Cpath fill='%23ffc83d' fill-opacity='.5' d='M48 80h3v4h-3zM100 70h3v4h-3zM130 72h3v4h-3zM318 78h3v4h-3zM410 56h3v4h-3zM470 84h3v4h-3zM566 80h3v4h-3zM684 66h3v4h-3zM750 80h3v4h-3zM872 86h3v4h-3zM940 76h3v4h-3zM1030 54h3v4h-3zM1094 84h3v4h-3z'/%3E%3C/svg%3E") bottom / 100% 100% no-repeat; }
+    @media (prefers-reduced-motion: reduce) { .sig { animation: none; } .pill { transition: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="sig" aria-hidden="true"><svg viewBox="0 0 100 50"><path d="M50 15 L46.5 6 L45 13.5 C38 8.5 26 6.5 11 10.5 C19 14 21.5 20 19.5 28.5 C27.5 24 35.5 26 40 34.5 C44 30 47 32.5 50 41 C53 32.5 56 30 60 34.5 C64.5 26 72.5 24 80.5 28.5 C78.5 20 81 14 89 10.5 C74 6.5 62 8.5 55 13.5 L53.5 6 Z"/></svg></div>
+    <div class="code">HTTP/1.1 404 NOT FOUND</div>
+    <h1>Signal lost. <span>This page isn't on patrol.</span></h1>
+    <p>The route you asked for doesn't exist (or got refactored away). The rest of the site is still up.</p>
+    <a class="pill" href="/">← Back to the homepage</a><a class="pill ghost" href="/#work">See my work</a>
+  </main>
+  <div class="city" aria-hidden="true"></div>
+</body>
+</html>
